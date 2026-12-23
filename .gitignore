@@ -17,3 +17,5 @@ __pycache__/
 # Node
 node_modules/
 frontend/dist/
+.dockerignore
+backend/data/
